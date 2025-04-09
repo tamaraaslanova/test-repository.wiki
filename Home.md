@@ -17,6 +17,9 @@ How to create a table?
 How to upload files?
 1. Code page > Add file > Commit changes 
 
+![https://github.com/tamaraaslanova/test-repository/blob/main/kittens.jpg]
+<picture> 
+
 How to add mail link? 
 
 [link text](mailto:email@email.com) – the preview will show differently. 
