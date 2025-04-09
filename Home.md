@@ -17,4 +17,11 @@ How to create a table?
 How to upload files?
 1. Code page > Add file > Commit changes 
 
-`
+How to add mail link? 
+
+[link text](mailto:email@email.com) – the preview will show differently. 
+
+
+`https://github.com/tamaraaslanova/test-repository/blob/5a4166c85b57f917968b254bd2224d22aa64db91/kittens.jpg`
+
+https://github.com/tamaraaslanova/test-repository/blob/5a4166c85b57f917968b254bd2224d22aa64db91/kittens.jpg 
