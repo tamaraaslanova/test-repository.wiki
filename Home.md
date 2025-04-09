@@ -15,4 +15,6 @@ How to create a table?
  
 ***
 How to upload files?
-1. Code page > Add file > 
+1. Code page > Add file > Commit changes 
+
+`
